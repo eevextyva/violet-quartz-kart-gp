@@ -1,8 +1,8 @@
 # Violet Quartz Kart GP
 
-![make.fun bounty](https://make.fun/badge/bounty/best-kart-racer-game-20261222-1600.svg)
-![make.fun rank](https://make.fun/badge/rank/best-kart-racer-game-20261222-1600.svg)
-![make.fun reward](https://make.fun/badge/reward/best-kart-racer-game-20261222-1600.svg)
+[![make.fun · best-kart-racer-game-20261222-1600](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/eevextyva/violet-quartz-kart-gp/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/eevextyva/violet-quartz-kart-gp/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
 
 A sunset-soaked pseudo-3D kart racer that runs entirely in one HTML file.
 Eight karts, three laps, glowing item boxes, drift boosts and slip-peels —
